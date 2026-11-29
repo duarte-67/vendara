@@ -1,0 +1,149 @@
+{
+  "_ajuda": "Cada produto tem 'busca' (termo usado nos links de busca das lojas) e 'links' opcionais. Cole seu link de afiliado em links.ml, links.shopee ou links.amazon e ele passa a ser usado no lugar da busca. Sem link, o botão abre a busca da loja (sem comissão).",
+  "produtos": [
+    {
+      "id": "fone-bluetooth",
+      "nome": "Fone de ouvido Bluetooth",
+      "categoria": "Eletrônicos",
+      "descricao": "Para música, chamadas e treino, sem fio.",
+      "tags": ["fone", "fones", "bluetooth", "headphone", "earphone", "audio", "musica", "sem fio", "treino"],
+      "busca": "fone bluetooth",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "carregador-turbo",
+      "nome": "Carregador rápido para celular",
+      "categoria": "Celular e acessórios",
+      "descricao": "Carrega mais rápido. Confira a compatibilidade com o seu aparelho.",
+      "tags": ["carregador", "turbo", "rapido", "celular", "tomada", "usb", "cabo", "energia"],
+      "busca": "carregador rapido celular",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "capinha-pelicula",
+      "nome": "Capinha e película para celular",
+      "categoria": "Celular e acessórios",
+      "descricao": "Proteção para tela e traseira. Informe o modelo na busca da loja.",
+      "tags": ["capinha", "capa", "pelicula", "celular", "protecao", "tela", "smartphone"],
+      "busca": "capinha pelicula celular",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "smartwatch",
+      "nome": "Smartwatch",
+      "categoria": "Eletrônicos",
+      "descricao": "Notificações, passos e batimentos no pulso.",
+      "tags": ["smartwatch", "relogio", "relogio inteligente", "pulseira", "fitness", "passos", "saude"],
+      "busca": "smartwatch",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "caixa-som",
+      "nome": "Caixa de som Bluetooth",
+      "categoria": "Eletrônicos",
+      "descricao": "Som portátil para casa, churrasco e viagem.",
+      "tags": ["caixa", "som", "caixinha", "bluetooth", "musica", "portatil", "festa", "churrasco"],
+      "busca": "caixa de som bluetooth",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "air-fryer",
+      "nome": "Air fryer (fritadeira elétrica)",
+      "categoria": "Casa e cozinha",
+      "descricao": "Frita com pouco ou nenhum óleo. Escolha a capacidade pelo tamanho da família.",
+      "tags": ["airfryer", "air fryer", "fritadeira", "cozinha", "fritar", "eletrodomestico", "sem oleo"],
+      "busca": "air fryer",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "jogo-panelas",
+      "nome": "Jogo de panelas",
+      "categoria": "Casa e cozinha",
+      "descricao": "Para equipar a cozinha de casa nova ou renovar a antiga.",
+      "tags": ["panela", "panelas", "cozinha", "cozinhar", "frigideira", "casa nova", "utensilios"],
+      "busca": "jogo de panelas",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "organizador",
+      "nome": "Organizadores para casa",
+      "categoria": "Casa e cozinha",
+      "descricao": "Caixas e prateleiras para armário, cozinha e banheiro.",
+      "tags": ["organizador", "organizar", "caixa", "armario", "prateleira", "casa", "arrumar", "banheiro"],
+      "busca": "organizador casa",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "skincare",
+      "nome": "Kit de cuidados com a pele",
+      "categoria": "Beleza",
+      "descricao": "Limpeza, hidratação e protetor solar para a rotina diária.",
+      "tags": ["skincare", "pele", "rosto", "hidratante", "protetor solar", "limpeza", "beleza", "creme"],
+      "busca": "kit skincare",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "secador-cabelo",
+      "nome": "Secador de cabelo",
+      "categoria": "Beleza",
+      "descricao": "Secagem rápida para o dia a dia.",
+      "tags": ["secador", "cabelo", "chapinha", "escova", "beleza", "salao", "secar"],
+      "busca": "secador de cabelo",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "halteres",
+      "nome": "Halteres e kit de treino em casa",
+      "categoria": "Esporte e fitness",
+      "descricao": "Para treinar em casa sem academia.",
+      "tags": ["halter", "halteres", "treino", "academia", "musculacao", "exercicio", "fitness", "casa", "elastico"],
+      "busca": "kit halteres",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "garrafa-termica",
+      "nome": "Garrafa térmica",
+      "categoria": "Esporte e fitness",
+      "descricao": "Mantém a bebida gelada ou quente por horas.",
+      "tags": ["garrafa", "termica", "squeeze", "agua", "copo", "viagem", "trabalho", "academia"],
+      "busca": "garrafa termica",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "furadeira",
+      "nome": "Furadeira e parafusadeira",
+      "categoria": "Ferramentas",
+      "descricao": "Para pequenos reparos e montagem de móveis.",
+      "tags": ["furadeira", "parafusadeira", "ferramenta", "ferramentas", "obra", "reparo", "bricolagem", "furar"],
+      "busca": "furadeira parafusadeira",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "cama-pet",
+      "nome": "Cama e acessórios para pet",
+      "categoria": "Pet",
+      "descricao": "Conforto para cães e gatos.",
+      "tags": ["pet", "cachorro", "gato", "cama", "caminha", "animal", "racao", "brinquedo"],
+      "busca": "cama pet",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "mochila",
+      "nome": "Mochila",
+      "categoria": "Moda e acessórios",
+      "descricao": "Para trabalho, escola ou viagem.",
+      "tags": ["mochila", "bolsa", "escola", "trabalho", "notebook", "viagem", "faculdade"],
+      "busca": "mochila notebook",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    },
+    {
+      "id": "controle-games",
+      "nome": "Controle e acessórios para games",
+      "categoria": "Games",
+      "descricao": "Controles, headsets e suportes para console e PC.",
+      "tags": ["controle", "joystick", "game", "games", "jogo", "console", "playstation", "xbox", "pc", "gamer"],
+      "busca": "controle gamer",
+      "links": { "ml": "", "shopee": "", "amazon": "" }
+    }
+  ]
+}

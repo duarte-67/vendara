@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VENDARA | Assistente de compras com inteligência artificial</title>
+  <meta name="description" content="Conte o que você procura e a VENDARA indica produtos do Mercado Livre, Shopee e Amazon. Inteligência que vende.">
+  <meta name="theme-color" content="#071A33">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#chat-input">Ir para o chat</a>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="brand" href="#" aria-label="VENDARA, página inicial">
+        <img src="assets/logo.svg" alt="VENDARA" width="170" height="37">
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#lojas">Lojas</a>
+        <a href="#transparencia">Transparência</a>
+      </nav>
+      <a class="btn btn--wa" data-wa href="#" target="_blank" rel="noopener" hidden>Falar no WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <svg class="hero__net" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="#1769E0" stroke-opacity=".35" stroke-width="1.5">
+          <path class="draw" d="M80 540 L300 420 L420 560 L640 380 L820 470 L1010 250 L1140 330"/>
+          <path d="M300 420 L360 230 L640 380"/>
+          <path d="M820 470 L760 640"/>
+          <path d="M1010 250 L920 110"/>
+        </g>
+        <g fill="#27D5E8" fill-opacity=".55">
+          <circle cx="80" cy="540" r="5"/><circle cx="300" cy="420" r="6"/><circle cx="420" cy="560" r="4"/>
+          <circle cx="640" cy="380" r="6"/><circle cx="820" cy="470" r="5"/><circle cx="360" cy="230" r="4"/>
+          <circle cx="760" cy="640" r="4"/><circle cx="920" cy="110" r="4"/>
+        </g>
+        <circle cx="1010" cy="250" r="9" fill="#16C784"/>
+        <circle cx="1140" cy="330" r="6" fill="#F5B942"/>
+      </svg>
+
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <h1>Diga o que você procura. A VENDARA mostra onde comprar.</h1>
+          <p class="lead">Converse como se estivesse falando com um vendedor. A inteligência artificial entende o que você precisa e indica produtos do Mercado Livre, da Shopee e da Amazon.</p>
+          <p class="hero__note">Inteligência que vende.</p>
+        </div>
+
+        <section class="chat" aria-labelledby="chat-title">
+          <div class="chat__head">
+            <span class="chat__dot" aria-hidden="true"></span>
+            <h2 id="chat-title">Assistente de compras</h2>
+          </div>
+          <div id="chat-log" class="chat__log" role="log" aria-live="polite" aria-relevant="additions"></div>
+          <div id="chips" class="chips" aria-label="Sugestões"></div>
+          <form id="chat-form" class="chat__form" autocomplete="off">
+            <label class="sr" for="chat-input">O que você quer comprar?</label>
+            <input id="chat-input" type="text" placeholder="Ex.: fone bluetooth para treinar" maxlength="200" required>
+            <button class="btn btn--go" type="submit">Enviar</button>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="sec">
+      <div class="wrap">
+        <h2>Como funciona</h2>
+        <ol class="steps">
+          <li>
+            <h3>Conte o que você precisa</h3>
+            <p>Escreva do seu jeito: o produto, para quem é e onde vai usar.</p>
+          </li>
+          <li>
+            <h3>Receba opções</h3>
+            <p>A VENDARA separa as melhores indicações e mostra em quais lojas procurar.</p>
+          </li>
+          <li>
+            <h3>Compre na loja</h3>
+            <p>Você finaliza a compra direto no site da loja, com o preço e a garantia dela.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="lojas" class="sec sec--alt">
+      <div class="wrap">
+        <h2>Onde a VENDARA procura</h2>
+        <ul class="stores">
+          <li><strong>Mercado Livre</strong><span>Grande variedade e envio rápido em muitos produtos.</span></li>
+          <li><strong>Shopee</strong><span>Preços baixos e cupons frequentes.</span></li>
+          <li><strong>Amazon</strong><span>Entrega confiável e lojas oficiais.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="transparencia" class="sec">
+      <div class="wrap wrap--narrow">
+        <h2>Transparência</h2>
+        <p>A VENDARA é afiliada do Mercado Livre, da Shopee e da Amazon. Quando você compra por um link daqui, a loja pode pagar uma comissão a nós. O preço para você não muda.</p>
+        <p>Preços, estoque e prazos são os da loja e podem mudar a qualquer momento. Confira tudo antes de finalizar a compra.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <img src="assets/logo.svg" alt="VENDARA" width="140" height="30">
+      <p>Inteligência que vende.</p>
+      <a class="btn btn--wa" data-wa href="#" target="_blank" rel="noopener" hidden>Falar no WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
